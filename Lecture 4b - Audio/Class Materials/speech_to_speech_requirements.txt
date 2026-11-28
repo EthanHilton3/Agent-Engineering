@@ -1,0 +1,4 @@
+fastrtc==0.0.34
+gradio>=5.50,<6
+numpy>=2,<3
+openai[realtime]>=3.26,<4
